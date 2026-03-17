@@ -1,0 +1,2 @@
+# rizzpoint.official.id
+mail
